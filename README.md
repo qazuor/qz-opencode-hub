@@ -423,6 +423,7 @@ npm run build --workspace=@qz-opencode-hub/pwa
 | Document | Description |
 |----------|-------------|
 | [MOTIVATION.md](MOTIVATION.md) | Why this project exists, problems it solves |
+| [DEPLOYMENT.md](DEPLOYMENT.md) | How to deploy with Cloudflare Tunnel for public access |
 | [API Docs](./docs/api.md) | Complete API reference (future) |
 | [Architecture](./docs/architecture.md) | Deep dive into system design (future) |
 

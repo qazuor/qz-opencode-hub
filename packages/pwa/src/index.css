@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-primary text-gray-100 font-mono;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-secondary;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-700 rounded;
+}
+
+/* Mobile-friendly touch targets */
+button, a {
+  @apply min-h-[44px] min-w-[44px];
+}
+
+/* Output streaming styles */
+.output-stream {
+  @apply whitespace-pre-wrap break-words;
+}
+
+.output-stream .tool-use {
+  @apply text-blue-400;
+}
+
+.output-stream .error {
+  @apply text-red-400;
+}
+
+.output-stream .success {
+  @apply text-green-400;
+}

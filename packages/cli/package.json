@@ -1,0 +1,34 @@
+{
+  "name": "qz-opencode",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "qz-opencode": "./dist/index.js"
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "commander": "^11.1.0",
+    "axios": "^1.6.5",
+    "dotenv": "^16.4.0",
+    "pidusage": "^3.0.2",
+    "tree-kill": "^1.2.2",
+    "open": "^10.1.0",
+    "inquirer": "^9.2.14"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/pidusage": "^2.0.5",
+    "@types/tree-kill": "^1.2.1",
+    "typescript": "^5.3.0",
+    "tsx": "^4.7.0",
+    "vitest": "^1.2.0",
+    "msw": "^2.1.0"
+  }
+}
